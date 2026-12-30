@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>404 - JTSimmsGamez</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #101020;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  max-width: 650px;
+  width: 100%;
+}
+
+.logo {
+  color: #b78aff;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 110px;
+  margin: 15px 0;
+  color: #9147ff;
+  text-shadow: 0 0 25px #9147ff;
+}
+
+h2 {
+  font-size: 27px;
+}
+
+p {
+  color: #aaaac4;
+  line-height: 1.6;
+}
+
+.character {
+  width: 280px;
+  max-width: 90%;
+  height: auto;
+  object-fit: contain;
+  margin: 15px auto;
+}
+
+button {
+  background: #9147ff;
+  border: none;
+  color: white;
+  padding: 15px 24px;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 8px;
+}
+
+button:hover {
+  background: #702bd6;
+}
+
+.secondary {
+  background: #292943;
+}
+
+footer {
+  margin-top: 40px;
+  color: #777;
+  font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="logo">JTSimmsGamez 🎮</div>
+
+  <h1>404</h1>
+
+  <h2>UH OH. WHERE DID IT GO?</h2>
+
+  <!-- IMAGE -->
+  <img
+    class="character"
+    src="images/turtle-cat.png"
+    alt="cat"
+  >
+
+  <p>
+    The page you're looking for has mysteriously disappeared.
+    <br>
+    We suspect the turtle-cat ate it.
+  </p>
+
+  <p id="excuse">
+    Current status: The cat is being questioned.
+  </p>
+
+  <button onclick="goHome()">
+    🏠 TAKE ME HOME
+  </button>
+
+  <button class="secondary" onclick="excuse()">
+    🎲 MAKE AN EXCUSE
+  </button>
+
+  <footer>
+    © 2026 JTSimmsGamez · We lost the page. Oops.
+  </footer>
+
+</div>
+
+<script>
+
+function goHome() {
+  window.location.href = "index.html";
+}
+
+const excuses = [
+  "The page went to get milk.",
+  "A creeper blew up the server.",
+  "The turtle-cat has been arrested.",
+  "We forgor",
+  "The developer was eating pizza.",
+  "The page rage quit.",
+  "Error 404: Brain not found.",
+  "The page is touching grass.",
+  "The page got lost.",
+  "The page is currently on vacation.",
+  "The page was eaten by a very hungry cat..",
+  "Have you tried turning the internet off and on?"
+];
+
+function excuse() {
+  const random = Math.floor(Math.random() * excuses.length);
+
+  document.getElementById("excuse").innerText =
+    excuses[random];
+}
+
+</script>
+
+</body>
+</html>
