@@ -1,0 +1,231 @@
+DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JTSimmsGamez - Official Website</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #101020;
+  color: white;
+}
+
+header {
+  background: #191932;
+  padding: 22px;
+  text-align: center;
+  border-bottom: 3px solid #9147ff;
+}
+
+header h1 {
+  color: #b78aff;
+  font-size: 30px;
+}
+
+nav {
+  margin-top: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 12px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #b78aff;
+}
+
+.hero {
+  text-align: center;
+  padding: 90px 20px;
+  background: linear-gradient(135deg, #25104b, #101020);
+}
+
+.hero h2 {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #ccccdd;
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.button {
+  display: inline-block;
+  background: #9147ff;
+  padding: 13px 25px;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.button:hover {
+  background: #702bd6;
+}
+
+section {
+  padding: 55px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+h2.section-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #b78aff;
+}
+
+.games {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.game {
+  background: #20203a;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #39395c;
+}
+
+.game h3 {
+  margin: 12px 0;
+}
+
+.game p {
+  color: #ccccdd;
+  margin-bottom: 18px;
+}
+
+.game .emoji {
+  font-size: 55px;
+}
+
+.about {
+  text-align: center;
+  color: #ccccdd;
+  line-height: 1.8;
+}
+
+.youtube {
+  background: #20203a;
+  padding: 35px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #191932;
+  color: #aaa;
+  margin-top: 40px;
+}
+
+@media (max-width: 500px) {
+  .hero h2 {
+    font-size: 32px;
+  }
+
+  nav a {
+    margin: 5px;
+    font-size: 14px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🎮 JTSimmsGamez</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#games">Games</a>
+    <a href="#youtube">YouTube</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h2>Welcome to my website!</h2>
+  <p>Thanks for visiting!</p>
+  <a href="#games" class="button">My Games</a>
+</div>
+
+<section id="games">
+  <h2 class="section-title">🎮 My Games</h2>
+
+  <div class="games">
+
+    <div class="game">
+      <div class="emoji">🐢🐱</div>
+      <h3>Cat Jump 2</h3>
+      <p>Play my newest game! Jump, explore, collect coins, and be so confused of how i thought of this!</p>
+      <a href="https://jtsimmsgamez.itch.io/catjump2" class="button">Play Game</a>
+    </div>
+
+    <div class="game">
+      <div class="emoji">🕹️</div>
+      <h3>More Games</h3>
+      <p>Check out my other projects and stuff!</p>
+      <a href="https://jtsimmsgamez.itch.io" class="button">View Games</a>
+    </div>
+
+    <div class="game">
+      <div class="emoji">🚀</div>
+      <h3>Coming Soon</h3>
+      <p>More games are currently in development!</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="youtube">
+  <h2 class="section-title">📺 My YouTube Channel</h2>
+
+  <div class="youtube">
+    <h3>JTSimmsGamez</h3>
+    <p>Watch my videos, gaming content, memes, and more!</p>
+    <br>
+    <a href="https://youtube.com/@jtsimms-gamez?si=SzwVW014okMvOS84" class="button">
+      Visit My Channel
+    </a>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="section-title">👋 About Me</h2>
+
+  <p class="about">
+    Welcome to my official website!
+    I'm JT, a small content creator and i make dumb silly games.
+    I enjoy making games, playing video games, creating videos,
+    and experimenting with new ideas.
+    Thanks for visiting!
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 JTSimmsGamez. All rights reserved.</p>
+  <p>Made with ❤️</p>
+</footer>
+
+</body>
+</html>
+
